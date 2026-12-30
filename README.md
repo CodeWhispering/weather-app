@@ -2,7 +2,7 @@
 
 # Nimbo — Previsão do Tempo
 
-[![Testes](https://github.com/NullVulp/weather-app/actions/workflows/testes.yml/badge.svg)](https://github.com/NullVulp/weather-app/actions/workflows/testes.yml)
+[![Testes](https://github.com/CodeWhispering/weather-app/actions/workflows/testes.yml/badge.svg)](https://github.com/CodeWhispering/weather-app/actions/workflows/testes.yml)
 
 App de previsão do tempo com **busca de cidades com autocompletar**, **sua localização**, condições atuais, **próximas 24 horas** e **próximos 7 dias**, usando os dados abertos da [Open-Meteo](https://open-meteo.com). Não precisa de chave de API.
 
@@ -72,7 +72,7 @@ weather-app/
 Requisitos: **Node.js 20+** e npm.
 
 ```bash
-git clone https://github.com/NullVulp/weather-app.git
+git clone https://github.com/CodeWhispering/weather-app.git
 cd weather-app
 npm install
 ```

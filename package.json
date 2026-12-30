@@ -4,7 +4,7 @@
   "description": "Previsão do tempo com busca de cidades, geolocalização, previsão horária e de 7 dias, favoritos e modo offline, usando a API aberta Open-Meteo.",
   "type": "module",
   "private": true,
-  "author": "NullVulp",
+  "author": "CodeWhispering",
   "license": "MIT",
   "scripts": {
     "dev": "vite",
