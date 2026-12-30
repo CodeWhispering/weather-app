@@ -1,0 +1,10 @@
+# Finais de linha iguais em qualquer sistema: LF em tudo, CRLF só nos .bat (o cmd precisa)
+* text=auto eol=lf
+*.bat text eol=crlf
+*.png binary
+*.jpg binary
+*.gif binary
+*.mp3 binary
+*.woff2 binary
+*.xlsx binary
+*.pdf binary
